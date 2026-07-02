@@ -6,12 +6,12 @@ use Illuminate\Database\Eloquent\Model;
 
 class Transaksi extends Model
 {
-    protected $table = 'transaksi';
+    protected $table = 'transaksis';
 
     protected $fillable = [
         'jenis',
         'nominal',
-        'keterangan',
-        'tanggal'
+        'tanggal',
+        'keterangan'
     ];
 }
